@@ -1,0 +1,8 @@
+# User Data & Security
+ETC/
+DATA/
+LOG/
+__pycache__/
+*.pyc
+.env
+.DS_Store
